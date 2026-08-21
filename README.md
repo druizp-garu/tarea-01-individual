@@ -1,0 +1,4 @@
+# "Growing up With K-Pop" Análisis
+[Growing Up With K-Pop](https://pudding.cool/2026/05/kpop-generations/) es, en su núcleo, un relato sobre el paso a la adultez (coming-of-age), la identidad inmigrante y la evolución de una amistad a lo largo de 30 años, usando la música como el hilo conductor que une todas sus etapas.
+***
+La pieza entrelaza la macrohistoria de la industria global del K-Pop con la microhistoria de una amistad que se extiende por tres décadas. El relato inicia a finales de los años noventa en los suburbios de Detroit, donde Minji y Eunice se conocen a los nueve años en una escuela sabatina de idioma coreano. Para ellas, las canciones de artistas pioneros como BoA o Seo Taiji & Boys no constituían un fenómeno comercial global, sino el trasfondo sonoro de su vida cotidiana y el vínculo afectivo con la tierra de sus padres
